@@ -1,0 +1,26 @@
+# Datos descargados por torchvision
+data/
+
+# Checkpoints de Lightning
+checkpoints/
+lightning_logs/
+logs/
+torchlogs/
+
+# Artefactos temporales
+*.png
+report_data.json
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+
+# Entornos virtuales
+.venv/
+env/
+
+# Qodo AI
+.qodo/
+
+# Claude Code internal
+.claude/
